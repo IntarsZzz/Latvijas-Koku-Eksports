@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latvijas Koku Eksports - Timber Logistics & Maritime Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Leaflet CSS for Map Control -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#1a1a1a', // Dark Grey
+                            light: '#333333',
+                            dark: '#000000',
+                        },
+                        accent: {
+                            DEFAULT: '#374151', // Accent Grey
+                            light: '#4b5563',
+                            dark: '#1f2937'
+                        },
+                        slate: {
+                            DEFAULT: '#64748b',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#111827' // Neutral dark instead of blue-ish
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom styles for Leaflet to match our aesthetic */
+        .leaflet-container {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .leaflet-bar a {
+            background-color: #fff !important;
+            color: #1a1a1a !important;
+            border: 1px solid #e2e8f0 !important;
+        }
+
+        .leaflet-bar a:hover {
+            background-color: #1a1a1a !important;
+            color: #fff !important;
+        }
+    </style>
+    <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "leaflet": "https://esm.sh/leaflet@1.9.4"
+  }
+}
+</script>
+    <link rel="stylesheet" href="/index.css">
+</head>
+
+<body class="bg-white text-slate-900 antialiased font-sans">
+    <div id="root"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
